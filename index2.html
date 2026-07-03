@@ -1,0 +1,331 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nestle Store</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(to top,rgb(218, 10, 10),rgb(5, 5, 5));
+}
+
+/* Heading */
+
+h1{
+    color:	#FFEA00;
+    text-align:center;
+    font-size:70px;
+    margin:20px 0;
+    letter-spacing:10px;
+}
+
+/* Banner */
+
+.banner{
+    display:block;
+    width:100%;
+    height:400px;
+    margin:auto;
+    border:5px solid rgb(51, 255, 0);
+    border-radius:20px;
+    object-fit:cover;
+}
+
+h2{
+    color:white;
+    text-align:center;
+    margin:30px;
+    font-size:40px;
+}
+
+/* Product Grid */
+
+.Main{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+/* Product Card */
+
+.dairy{
+    background:rgb(245, 229, 7);
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.4);
+    transition:.3s;
+    text-align:center;
+}
+
+.dairy:hover{
+    transform:translateY(-10px);
+}
+
+.dairy img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    background:#fff;
+    margin-top: 15px;
+}
+
+.dairy h3{
+    margin:10px;
+}
+
+.price{
+    color:red;
+    font-size:22px;
+    font-weight:bold;
+}
+
+button{
+    width:90%;
+    height:45px;
+    margin:15px 0;
+    background:red;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:17px;
+}
+
+button:hover{
+    background:black;
+}
+
+footer{
+    margin-top:40px;
+    background:black;
+    color:white;
+    text-align:center;
+    padding:20px;
+    font-size:30px;
+}
+
+/* Tablet */
+
+@media(max-width:992px){
+
+.Main{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+/* Mobile */
+
+@media(max-width:600px){
+
+.Main{
+grid-template-columns:1fr;
+}
+
+h1{
+font-size:45px;
+}
+
+.banner{
+height:220px;
+}
+
+h2{
+font-size:28px;
+}
+
+}
+.search-box{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:20px auto;
+    gap:10px;
+}
+
+.search-box input{
+    width:350px;
+    height:45px;
+    padding:10px;
+    font-size:18px;
+    border:2px solid #ccc;
+    border-radius:25px;
+    outline:none;
+}
+
+.search-box input:focus{
+    border-color:red;
+}
+
+.search-box button{
+    width:120px;
+    height:45px;
+    border:none;
+    background:red;
+    color:white;
+    font-size:16px;
+    border-radius:25px;
+    cursor:pointer;
+}
+
+.search-box button:hover{
+    background:black;
+} 
+
+</style>
+
+</head>
+
+<body>
+
+<h1>O T T- M O V I E S</h1>
+
+<img class="banner"
+src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeAxCzmhqcjyqg0ZE5yu5CxjMRPn5MSHvH9W-bIHOYM9xu0Hf_PmUeTP4_&s=10"
+alt="Nestle Banner">
+
+<h2>Movies</h2>
+
+<div class="Main">
+
+<div class="dairy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS_qmhD0EqOgU8BhMn3MCVFs3UpEHiuaRHc11riF1nrp-8zqSG5ZsdIv-Q&s=10">
+<h3>Jackson Durai
+</h3>
+<p class="price">₹250</p>
+<button>Book Now</button>
+</div>
+
+<div class="dairy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSUJ8SGGxcDxVeCqd_OJOhlItJ8gsgR08qmeOjDQs-wPRwG39qYRg1soa7&s=10">
+<h3>Super Deluxe</h3>
+<p class="price">₹50</p>
+<button>Book Now</button>
+</div>
+
+<div class="dairy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFVz1kz4RELVewh2NY7Jd_fnRWnFg3EsF1fPFWKuHRzdOEoet3q1WQmYBY&s=10">
+<h3>Anbe Sivam
+</h3>
+<p class="price">₹120</p>
+<button>Book Now</button>
+</div>
+
+<div class="dairy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2DQCMN1SrTOgOhdmeS6aeyzclruQXaAeGKIasy1RZdwdt1i7vlTMaK7I8&s=10">
+<h3>96</h3>
+<p class="price">₹180</p>
+<button>Book Now</button>
+</div>
+
+<div class="dairy">
+<img src="https://data1.ibtimes.co.in/photo/en/full/59833/balloon-upcoming-tamil-horror-film-written-directed-by-sinish-produced-by-shan-sutharsan.jpg?w=879">
+<h3>Balloon</h3>
+<p class="price">₹60</p>
+<button>Order Now</button>
+</div>
+
+<div class="dairy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx_Oui45SsxODL8Am5Ohf5AFmqylGCnc9UTK1OgE5Lc8oCduceOo4-MP8&s=10">
+<h3>Pariyerum Perumal</h3>
+<p class="price">₹200</p>
+<button>Order Now</button>
+</div>
+
+<div class="dairy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoeMRRe7Gcg1XH5G8f5qrcLUtLkPKoV1D0x-Of2CrutLRSEe533XbNE7g&s=10  ">
+<h3>Dragon</h3>
+<p class="price">₹150</p>
+<button>Book Now</button>
+</div>
+
+<div class="dairy">
+<img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC,e-usm-2-2-0.5-0.008/et00502802-zlhsbqdruq-portrait.jpg">
+<h3>Gatta Kusthi</h3>
+<p class="price">₹75</p>
+<button>Book Now</button>
+</div>
+
+<div class="dairy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQffNDSoRiyyvzmzokJj5bhHJlyo6Yy8Ewsum_9hVl_UWotkgLFnMMISw-S&s=10">
+<h3>Youth</h3>
+<p class="price">₹260</p>
+<button>Book Now</button>
+</div>
+
+<div class="dairy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVnvaVqLy-aoqpKcpycb5mbUgU851qgcoWB_mFwEeHaS_Hv44GPwjzbZjl&s=10">
+<h3>Pokiri</h3>
+<p class="price">₹130</p>
+<button>Book Now</button>
+</div>
+
+<div class="dairy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFno0XTIeL96trRvhOcZ-TJCZ5ergn_vau6tV1sXZTd94x8XmBN6pr0DV3&s=10">
+<h3>Game Over</h3>
+<p class="price">₹55</p>
+<button>Order Now</button>
+</div>
+
+<div class="dairy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShhp4kk7V0zDf_kKscMCHhRuhfaHxGmkfx6AKlzbKjMWBgU44CvV1cvs1X&s=10">
+<h3>Ambikapathy</h3>
+<p class="price">₹300</p>
+<button>Book Now</button>
+</div>
+
+<div class="dairy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4d4KlV8cn8iB1IRR67c5HDEHZNMbT6vN5J7ZRlczlHw&s=10">
+<h3>Aayirathil Oruvan </h3>
+<p class="price">₹140</p>
+<button>Book Now</button>
+</div>
+
+<div class="dairy">
+<img src="https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/kick-tamil-et00340326-1663749424.jpg">
+<h3>Kick</h3>
+<p class="price">₹70</p>
+<button>Book Now</button>
+</div>
+
+<div class="dairy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYd2CK86fZ8CTCFtfoBLHDdGQKZg-MKu52UYjnwnJ7gqdWZyy7UvmdLfk&s=10">
+<h3>Sarpatta</h3>
+<p class="price">₹240</p>
+<button>Order Now</button>
+</div>
+
+<div class="dairy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS99lNhQq-16F4UevHLn6dLUHbETKEkwXRapJX0WD-paYIdGw-PKr1uXOgq&s=10">
+<h3>Thiruchitrambalam
+</h3>
+<p class="price">₹135</p>
+<button>Order Now</button>
+</div>
+
+</div>
+
+<footer>
+<p>Gain Access to Unlimited
+  movies,Tv,shows,and more.
+</p>
+<div class="search-box">
+    <input type="text" placeholder="Search products...">
+    <button> Search</button>
+</div
+
+</footer>
+
+</body>
+</html>
